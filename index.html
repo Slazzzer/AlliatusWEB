@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alliatus</title>
+    <link rel="icon" type="image\x-icon" href="images/coffee-break.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" href="images/bee-cursor.svg" as="image" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800;900&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+</head>
+<body>
+    <!-- Гифка при вращении логотипа -->
+    <div id="rotation-gif" class="rotation-gif-container" style="display: none;">
+        <div class="tenor-gif-embed" data-postid="18775286" data-share-method="host" data-aspect-ratio="1.37339" data-width="100%">
+            <a href="https://tenor.com/view/tom-ching-cheng-hanji-chinese-chinese-tom-tom-and-jerry-gif-18775286">Tom Ching Cheng Hanji GIF</a>from 
+            <a href="https://tenor.com/search/tom-gifs">Tom GIFs</a>
+        </div>
+    </div>
+    <!-- Панель навигации -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo-wrapper">
+                    <span class="click-hint">
+                        Клац
+                        <span class="arrow-to-logo">→</span>
+                    </span>
+                    <h1 class="logo">Alliatus</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#how-it-works">How it works</a></li>
+                    <li><a href="#member-stories">Member stories</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#login" class="login-btn">Log in</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">
+                        <span class="italic-bold">Level <span class="up-word">Up</span></span> with a Curated Mastermind Circle
+                    </h2>
+                    <p class="hero-description">
+                        Alliatus connects ambitious people into small, handpicked groups for honest feedback, strategy sessions, and real accountability.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" id="apply-now-btn">Apply Now</button>
+                        <a href="#footer" class="btn btn-outline">
+                            <span class="question-mark">?</span>
+                            Learn How It Works
+                            <span class="question-mark">?</span>
+                        </a>
+                    </div>
+                    <div class="hero-rating">
+                        <p class="rating-text"><strong class="rating-value">4.9★</strong> <span>average rating</span></p>
+                        <p>Feedback from real members across sessions.</p>
+                    </div>
+                </div>
+                <div class="hero-images">
+                    <img src="images/Star-hero.svg" alt="Star" class="hero-star hero-star-big">
+                    <div class="image-stroke stroke-1"></div>
+                    <div class="image-stroke stroke-2"></div>
+                    <img src="images/hero-image.png" alt="Hero image" class="hero-main-image" loading="eager">
+                    <img src="images/Astroida-hero.svg" alt="Star" class="hero-star hero-star-medium">
+                    <img src="images/Astra-big-hero.svg" alt="Star" class="hero-star hero-star-small">
+                    <div class="tag tag-1">Real conversations.</div>
+                    <div class="tag tag-2">Collective growth.</div>
+                    <div class="tag tag-3">Fresh insights.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция с цифрами -->
+    <section class="numbers">
+        <div class="container">
+            <div class="numbers-list">
+                <div class="number-item">
+                    <h3 class="number-value">82%</h3>
+                    <p class="number-description">of members say they gained clarity within the first 2 sessions</p>
+                </div>
+                <div class="number-item">
+                    <h3 class="number-value">93%</h3>
+                    <p class="number-description">report feeling more accountable</p>
+                </div>
+                <div class="number-item">
+                    <h3 class="number-value">6</h3>
+                    <p class="number-description">6-person circles. The sweet spot for focused, diverse conversations.</p>
+                </div>
+                <div class="number-item">
+                    <h3 class="number-value">1,200+</h3>
+                    <p class="number-description">hours of mastermind sessions hosted</p>
+                </div>
+                <div class="number-item">
+                    <h3 class="number-value">75%</h3>
+                    <p class="number-description">return for a second cycle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция о нас -->
+    <section id="about" class="about">
+        <div class="container">
+            <p class="section-label">What is Alliatus?</p>
+            <h2 class="section-title">
+                <span class="italic-bold">Not</span> Your Typical Networking Group.
+            </h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/about-image.png" alt="About image" loading="lazy">
+                    <img src="images/Star-About-big.svg" alt="Star" class="about-star about-star-big">
+                    <img src="images/Star-About-small.svg" alt="Star" class="about-star about-star-small">
+                </div>
+                <div class="about-features">
+                    <div class="about-intro">
+                        <p>Alliatus is a curated mastermind platform that brings together motivated individuals in small groups for deep conversation, honest feedback, and collective accountability.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Small, Handpicked Circles</h3>
+                        <p class="feature-text">You're matched with 5–6 people who are aligned with your stage, goals, and mindset.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Real Conversations</h3>
+                        <p class="feature-text">No fluff. Get feedback, ask for help, and brainstorm challenges in structured calls.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3 class="feature-title">Consistent Growth</h3>
+                        <p class="feature-text">Ongoing sessions to help you stay accountable, make bold moves, and reach goals faster.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция как это работает -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <p class="section-label">How It Works</p>
+            <h2 class="section-title">
+                From Application to<br>
+                Transformation —<br>
+                <span class="italic-bold">Step by Step</span>
+            </h2>
+            <div class="how-it-works-content">
+                <div class="steps-top">
+                    <!-- Steps 1-2 will be loaded dynamically from data/steps.json -->
+                </div>
+                <div class="how-it-works-middle">
+                    <div class="how-it-works-image">
+                        <img src="images/how-it-works.png" alt="How it works image" loading="lazy">
+                    </div>
+                    <div class="steps-bottom">
+                        <!-- Steps 3-4 will be loaded dynamically from data/steps.json -->
+                    </div>
+                </div>
+                <div class="how-it-works-stars">
+                    <img src="images/Star-other.svg" alt="Star" class="how-star how-star-1">
+                    <img src="images/Star-Big.png" alt="Star" class="how-star how-star-2">
+                    <img src="images/Star-black.svg" alt="Star" class="how-star how-star-3">
+                </div>
+                <div class="whats-included">
+                    <h3 class="included-title">what's included</h3>
+                    <p class="included-text">
+                        Private online community
+                        <img src="images/dot.svg" alt="dot" class="included-dot">Goal-tracking and reflection tools
+                        <img src="images/dot.svg" alt="dot" class="included-dot">Access to session<br>
+                        recordings (optional for privacy)
+                        <img src="images/dot.svg" alt="dot" class="included-dot">Session prep templates & prompts
+                        <img src="images/dot.svg" alt="dot" class="included-dot">Library of expert<br>
+                        resources
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция для кого это -->
+    <section id="who-its-for" class="who-its-for">
+        <div class="container">
+            <p class="section-label">Who It's For</p>
+            <h2 class="section-title">
+                <span>Made for People </span><span class="italic-bold">Like You</span>
+            </h2>
+            <div class="who-content">
+                <div class="who-card who-card-yellow">
+                    <h3 class="who-title"><span>This </span><span class="italic-bold">Is</span> <span class="italic-bold">for You</span><span> If...</span></h3>
+                    <div class="who-tags">
+                        <div class="who-tag">You're an <strong>entrepreneur, solopreneur,</strong> or <strong>freelancer</strong></div>
+                        <div class="who-tag">You crave honest <strong>feedback</strong> and outside perspective</div>
+                        <div class="who-tag">You want to <strong>help others</strong> while <strong>evolving yourself</strong></div>
+                        <div class="who-tag">You value <strong>real conversations</strong> over shallow networking</div>
+                    </div>
+                    <img src="images/this-is-for-you.png" alt="Who it's for image" class="who-image" loading="lazy">
+                </div>
+                <div class="who-card who-card-border">
+                    <h3 class="who-title"><span>This Is </span><span class="italic-black">NOT  </span><span class="italic-bold">for You</span><span> If...</span></h3>
+                    <img src="images/This-is-not-for-you.png" alt="Who it's not for image" class="who-image" loading="lazy">
+                    <div class="who-tags">
+                        <div class="who-tag">You're just looking to promote your business</div>
+                        <div class="who-tag">You can't commit to regular attendance</div>
+                        <div class="who-tag">You're not open to giving or receiving feedback</div>
+                        <div class="who-tag">You prefer passive learning to active participation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция отзывов -->
+    <section id="member-stories" class="testimonials">
+        <div class="container">
+            <div class="testimonials-grid">
+                <div class="testimonials-header">
+                    <p class="section-label"><strong>testimonials</strong></p>
+                    <h2 class="section-title">
+                        <span>What Our Members </span><span class="italic-bold">Are Saying</span>
+                    </h2>
+                </div>
+                <div class="testimonial-description"></div>
+                <!-- Testimonials will be loaded dynamically from data/testimonials.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция facilitators -->
+    <section id="facilitators" class="facilitators">
+        <div class="container">
+            <p class="section-label">Your Hosts & Guides</p>
+            <h2 class="section-title">
+                <span>Meet Your </span><span class="italic-bold">Facilitators</span>
+            </h2>
+            <div class="facilitators-grid">
+                <!-- Facilitators will be loaded dynamically from data/facilitators.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция pricing -->
+    <section id="events" class="pricing">
+        <div class="container">
+            <p class="section-label">PRICING</p>
+            <h2 class="section-title">
+                <span class="italic-bold">Plans</span><span> That Fit You</span>
+            </h2>
+            <div class="pricing-cards">
+                <!-- Pricing cards will be loaded dynamically from data/pricing.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция faq -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <p class="section-label">Need More Info?</p>
+            <h2 class="section-title">
+                <span>Frequently Asked </span><span class="italic-bold"><br>Questions</span>
+            </h2>
+            <div class="faq-content">
+                <div class="faq-left">
+                    <div class="faq-item faq-item-open">
+                        <div class="faq-question">
+                            <h3>How do the group sessions work?</h3>
+                            <img src="images/Arrow-up.svg" alt="Arrow up" class="faq-icon">
+                        </div>
+                        <div class="faq-answer">
+                            <p>Each session takes place on Zoom and follows a guided structure, including check-ins, goal sharing, and peer feedback. You'll always know what to expect.</p>
+                        </div>
+                    </div>
+                    <div class="faq-grid">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Can I join from anywhere?</h3>
+                                <img src="images/Arrow-down.svg" alt="Arrow down" class="faq-icon">
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Is there a long-term commitment?</h3>
+                                <img src="images/Arrow-down.svg" alt="Arrow down" class="faq-icon">
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>What if I can't make a live session?</h3>
+                                <img src="images/Arrow-down.svg" alt="Arrow down" class="faq-icon">
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Who are the other members?</h3>
+                                <img src="images/Arrow-down.svg" alt="Arrow down" class="faq-icon">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-image">
+                    <img src="images/FAQ.png" alt="FAQ image" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <h2 class="footer-logo">Alliatus</h2>
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <a href="#home">Home</a>
+                            <a href="#about">About</a>
+                            <a href="#how-it-works">How It Works</a>
+                            <a href="#member-stories">Member Stories</a>
+                            <a href="#events">Events</a>
+                        </div>
+                        <div class="footer-column">
+                            <a href="#faq">FAQ</a>
+                            <a href="#contact">Contact</a>
+                            <a href="#privacy">Privacy Policy</a>
+                            <a href="#terms">Terms of Service</a>
+                        </div>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link">
+                            <img src="images/facebook-footer.svg" alt="Facebook">
+                        </a>
+                        <a href="#" class="footer-social-link">
+                            <img src="images/in-footer.svg" alt="LinkedIn">
+                        </a>
+                        <a href="#" class="footer-social-link">
+                            <img src="images/messanger-footer.svg" alt="Messenger">
+                        </a>
+                        <a href="#" class="footer-social-link">
+                            <img src="images/insta-footer.svg" alt="Instagram">
+                        </a>
+                    </div>
+                    <p class="footer-copyright">© 2025 Alliatus. All rights reserved.<br>Powered by connection, clarity, and community.</p>
+                </div>
+                <div class="footer-right">
+                    <div class="footer-cta">
+                        <h3 class="footer-cta-title">
+                            <span>Let's Get </span><span class="italic-bold">Started!</span>
+                        </h3>
+                        <p class="footer-cta-text">Join a supportive circle of minds and start growing with intention.<br><br>There's a seat at the table waiting for you.</p>
+                        <div class="footer-cta-button-wrapper">
+                            <button class="btn btn-primary">Join Alliatus</button>
+                            <div class="footer-stars">
+                                <img src="images/Star-white-footer.svg" alt="Star" class="footer-star footer-star-1">
+                                <img src="images/Star-black-footer.svg" alt="Star" class="footer-star footer-star-2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
